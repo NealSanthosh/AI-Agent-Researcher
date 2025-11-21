@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Agent</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="app">
+    <header class="top-bar">
+        <div class="title-block">
+            <h1>AI Agent</h1>
+            <p>Agentic assistant — demo mode</p>
+        </div>
+        <!-- <button class="home-btn">Home</button> -->
+    </header>
+
+    <main class="chat-container" id="chat-container">
+        <!-- Messages injected here -->
+    </main>
+
+    <footer class="input-bar">
+        <form id="chat-form">
+            <input
+                type="text"
+                id="user-input"
+                autocomplete="off"
+                placeholder="Ask Any Topic — e.g. 'Research EV battery suppliers in India'"
+            >
+            <button type="submit" id="send-btn">Send</button>
+        </form>
+    </footer>
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
